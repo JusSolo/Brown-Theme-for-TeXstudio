@@ -76,16 +76,22 @@ QAbstractItemView::item:selected{
     background:#E67D22;
     color:#1A1614;
 }
-
 /* Tabs */
 QTabWidget::pane{
     background:#1A1614;
     border-top:1px solid #3A2C20;
 }
+
+/* Estilo general de pestañas */
 QTabBar::tab{
     background:#241D18;
     color:#BFA98E;
     border:1px solid #3A2C20;
+}
+
+/* Pestañas horizontales de documentos */
+QTabBar::tab:top,
+QTabBar::tab:bottom{
     border-bottom:none;
     border-top-left-radius:8px;
     border-top-right-radius:8px;
@@ -93,11 +99,37 @@ QTabBar::tab{
     padding:8px 16px;
     margin-right:2px;
 }
-QTabBar::tab:selected{
+
+/* Barra lateral izquierda y derecha */
+QTabBar::tab:left,
+QTabBar::tab:right{
+    min-width:24px;
+    max-width:30px;
+    min-height:24px;
+    padding:5px;
+    margin:1px;
+    border-radius:4px;
+    background:#211A17;
+    color:#BFA98E;
+}
+
+/* Pestañas horizontales seleccionadas */
+QTabBar::tab:top:selected,
+QTabBar::tab:bottom:selected{
     background:#2D2314;
     color:#F5E6D3;
     border-top:3px solid #E67D22;
 }
+
+/* Pestaña lateral seleccionada */
+QTabBar::tab:left:selected,
+QTabBar::tab:right:selected{
+    background:#2D2314;
+    color:#F5E6D3;
+    border-left:3px solid #E67D22;
+}
+
+/* Efecto al pasar el cursor */
 QTabBar::tab:hover{
     background:#372C24;
 }
