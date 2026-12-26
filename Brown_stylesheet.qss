@@ -267,3 +267,36 @@ QFrame[frameShape="6"] { /* QFrame::StyledPanel en menús flotantes */
     color: #F5E6D3 !important;
     border: 1px solid #E67D22 !important;
 }
+
+
+
+/* Numeración de líneas compacta */
+QLineNumberPanel {
+    background-color: #211A17;
+    color: #D3A57F;
+    font-size: 1opt;
+
+    min-width: 30px;
+    max-width: 35px;
+
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
+
+
+/* Panel de marcadores */
+QLineMarkPanel {
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
+
+
+
+/* Panel de plegado */
+QFoldPanel {
+    padding: 0px;
+    margin: 0px;
+    border: none;
+}
