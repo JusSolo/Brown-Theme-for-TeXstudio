@@ -1,5 +1,5 @@
 /*
- ClaudeTeX v3
+ Brown Theme for TeXstudio | JusSolo
  Warm theme for TeXstudio
 */
 
@@ -72,7 +72,10 @@ QAbstractItemView::item{
 QAbstractItemView::item:hover{
     background:#34271E;
 }
-QAbstractItemView::item:selected{
+QAbstractItemView::item:selected,
+QTreeView::item:selected:active,
+QTreeView::item:selected:!active,
+QTreeWidget::item:selected{
     background:#E67D22;
     color:#1A1614;
 }
@@ -139,8 +142,7 @@ QMenuBar,QMenu,QStatusBar,QToolBar{
     background:#231C18;
     color:#F5E6D3;
 }
-QMenuBar::item:selected,
-QMenu::item:selected{
+QMenuBar::item:selected{
     background:#34271E;
     color:#E67D22;
 }
@@ -220,25 +222,20 @@ QHeaderView::section{
 QSplitter::handle{
     background:#31261E;
 }
-QToolTip{
-    background:#2D2314;
-    color:#F5E6D3;
-    border:1px solid #E67D22;
-}
 /* --- Estilo para la viñeta emergente / ToolTip de sugerencias ortográficas --- */
 QToolTip {
-    background-color: #2D2314 !important;
-    color: #F5E6D3 !important;
-    border: 1px solid #E67D22 !important;
+    background-color: #2D2314;
+    color: #F5E6D3;
+    border: 1px solid #E67D22;
     border-radius: 4px;
     padding: 4px 8px;
 }
 
 /* --- Menú contextual que aparece al hacer clic derecho sobre una palabra con error --- */
 QMenu {
-    background-color: #231C18 !important;
-    color: #F5E6D3 !important;
-    border: 1px solid #4A3A2A !important;
+    background-color: #231C18;
+    color: #F5E6D3;
+    border: 1px solid #4A3A2A;
     padding: 4px;
 }
 
@@ -249,8 +246,8 @@ QMenu::item {
 }
 
 QMenu::item:selected {
-    background-color: #34271E !important;
-    color: #E67D22 !important;
+    background-color: #34271E;
+    color: #E67D22;
 }
 
 QMenu::separator {
@@ -259,31 +256,16 @@ QMenu::separator {
     margin: 4px 0px;
 }
 
-/* --- Estilo para ventanas o desplegables emergentes (Popup Widgets) --- */
-QWidget[class*="Popup"],
-QFrame[class*="Popup"],
-QFrame[frameShape="6"] { /* QFrame::StyledPanel en menús flotantes */
-    background-color: #231C18 !important;
-    color: #F5E6D3 !important;
-    border: 1px solid #E67D22 !important;
-}
-
-
-
 /* Numeración de líneas compacta */
 QLineNumberPanel {
     background-color: #211A17;
     color: #D3A57F;
-    font-size: 1opt;
-
-    min-width: 30px;
-    max-width: 35px;
+    font-size: 10pt;
 
     padding: 0px;
     margin: 0px;
     border: none;
 }
-
 
 /* Panel de marcadores */
 QLineMarkPanel {
@@ -291,8 +273,6 @@ QLineMarkPanel {
     margin: 0px;
     border: none;
 }
-
-
 
 /* Panel de plegado */
 QFoldPanel {
